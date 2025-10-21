@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@tms.com",
+    "password": "admin",
+    "role": "admin",
+    "createdAt": "2025-10-11T05:18:32.378Z"
+  },
+  {
+    "id": 2,
+    "username": "Adnan",
+    "email": "rmsh9292@gmail.com",
+    "password": "1234",
+    "role": "user",
+    "createdAt": "2025-10-11T05:31:23.138Z"
+  },
+  {
+    "id": 3,
+    "username": "ALDALIMI",
+    "email": "aldalimi504@gmail.com",
+    "password": "1234",
+    "role": "user",
+    "createdAt": "2025-10-14T06:08:02.134Z"
+  }
+]
